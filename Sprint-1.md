@@ -1,38 +1,88 @@
-# MOTIVACIÓN
+# ⚡ SMARTWATT AI  
+## Inteligencia Artificial aplicada al ahorro energético
 
-Nuestra motivación para realizar este proyecto es la volatilidiad energética en España, ya que el consumidor doméstico se encuentra en una situación de indefensión. El sistema por el cual sufrimos la tarificación por horas ha transformado el acto cotidiano de encender un electrodoméstico en una decisión financiera.
+---
 
-**¿Por qué nace SmartWatt?**
-Nace por trés razones principales:
-* La interpretación de la información: Existe una gran cantidad de datos abiertos (Open Data) de Red Eléctrica (ESIOS) y servicios meteorológicos, pero están fragmentados y son difíciles de interpretar para el ciudadano medio.
-* Falta de Proactividad: Las apps actuales son reactivas (muestran lo que ya gastaste). Nuestro proyecto busca ser proactivo: utiliza la IA para anticiparse al mercado y al clima.
-* Sostenibilidad y Ahorro: No solo buscamos reducir la factura en un 20-30%, sino también desplazar el consumo a horas donde la energía es más limpia (mayor peso de renovables en la red), alineando el ahorro personal con el beneficio medioambiental.
+# 🌍 MOTIVACIÓN
 
-# OBJETIVOS Y SUBOBJETIVOS DEL PROYECTO
+En España, el precio de la electricidad cambia constantemente debido al sistema de tarificación por horas. Esto provoca que acciones cotidianas como poner una lavadora o utilizar el horno dependan cada vez más del momento del día en el que se consumen.
 
-Nuestro objetivo es desarrollar una plataforma inteligente de gestión energética que integre datos en tiempo real de mercados eléctricos y previsiones meteorológicas para ofrecer recomendaciones personalizadas de consumo, optimizando el gasto del hogar mediante modelos predictivos de Inteligencia Artificial.
+Actualmente, el consumidor doméstico dispone de una gran cantidad de información energética pública, pero esta se encuentra fragmentada, es compleja y difícil de interpretar sin conocimientos técnicos.
 
-Para ello queremos cumplir con tres objetivos principales:
+SmartWatt nace con el objetivo de transformar todos esos datos en decisiones simples, automáticas e inteligentes.
 
-**Objetivo Nº1: Integración de Fuentes de Datos y Arquitectura (Sistemas)**
-* Implementar un módulo de conexión con la API de ESIOS para la ingesta automatizada del Precio Voluntario para el Pequeño Consumidor (PVPC) cada 24 horas.
+---
 
-* Integrar la API de OpenWeather para correlacionar el consumo previsto con variables climáticas (nubosidad para placas solares o temperatura para calefacción).
+## ¿Por qué nace SmartWatt?
 
-* Diseñar un modelo de datos en MySQL que almacene el histórico de precios y el perfil de uso simulado del usuario.
+### 📊 Interpretación inteligente de datos
+Red Eléctrica y los servicios meteorológicos ofrecen grandes volúmenes de información en tiempo real, pero el usuario medio no dispone de herramientas capaces de convertir esos datos en recomendaciones útiles y comprensibles.
 
-**Objetivo Nº2: Inteligencia de Negocio y Modelado Predictivo (IA)**
+### 🤖 De aplicaciones reactivas a asistentes predictivos
+Las aplicaciones actuales únicamente muestran el consumo realizado. SmartWatt da un paso más allá utilizando Inteligencia Artificial para anticiparse al mercado energético y ofrecer recomendaciones antes de que el gasto ocurra.
 
-* Desarrollar un modelo de Series Temporales (usando librerías como Scikit-learn o Prophet) para predecir tendencias de precios antes de su publicación oficial.
+### 🌱 Ahorro y sostenibilidad
+El proyecto no solo busca reducir el coste de la factura eléctrica entre un 20% y un 30%, sino también fomentar el consumo energético en las horas más sostenibles, aprovechando los momentos con mayor presencia de energías renovables.
 
-* Crear un algoritmo de recomendación que identifique las "Ventanas de Oportunidad" diarias basándose en el cruce de precio bajo y condiciones climáticas óptimas.
+---
 
-* Implementar una lógica de Simulación de Ahorro que cuantifique el beneficio económico real de seguir las sugerencias del asistente.
+# 🎯 OBJETIVOS DEL PROYECTO
 
-**Objetivo Nº3: Interacción y Valor de Usuario (Producto)**
+El objetivo principal de SmartWatt es desarrollar una plataforma inteligente capaz de integrar datos energéticos y meteorológicos en tiempo real para generar recomendaciones personalizadas de consumo mediante modelos predictivos basados en Inteligencia Artificial.
 
-* Diseñar una interfaz intuitiva (Dashboard) que visualice de forma clara los periodos de luz "Caro", "Medio" y "Barato".
+---
 
-* Configurar un sistema de alertas proactivas (Notificaciones Push) que avise al usuario en los momentos de precio mínimo (Hora Oro).
+# 🧩 OBJETIVO 1 — Integración y Arquitectura de Sistemas
 
-* Evaluar la viabilidad del modelo de negocio mediante el análisis del TAM-SAM (mercado de hogares con tarifa regulada en España).
+### 🔌 Integración de APIs
+Implementar conexiones automáticas con:
+- API ESIOS → precios PVPC en tiempo real.
+- OpenWeather API → variables climáticas relevantes.
+
+### 🗄️ Gestión y almacenamiento de datos
+Diseñar un modelo de datos en MySQL para almacenar:
+- Histórico de precios eléctricos.
+- Información meteorológica.
+- Perfil de consumo del usuario.
+
+### ⚙️ Arquitectura escalable
+Desarrollar una arquitectura modular preparada para futuras integraciones y ampliaciones del sistema.
+
+---
+
+# 🧠 OBJETIVO 2 — Inteligencia Artificial y Predicción
+
+### 📈 Modelado predictivo
+Desarrollar modelos de series temporales utilizando herramientas como:
+- Scikit-learn
+- Prophet
+
+Con el fin de anticipar tendencias de precios antes de su publicación oficial.
+
+### 💡 Recomendaciones inteligentes
+Crear algoritmos capaces de detectar automáticamente las mejores “Ventanas de Oportunidad” para consumir energía.
+
+### 💰 Simulación de ahorro
+Implementar un sistema que permita estimar cuánto dinero habría ahorrado el usuario siguiendo las recomendaciones del asistente.
+
+---
+
+# 👤 OBJETIVO 3 — Experiencia de Usuario y Producto
+
+### 📊 Dashboard intuitivo
+Diseñar una interfaz clara y visual donde el usuario pueda identificar rápidamente:
+- Horas baratas
+- Horas medias
+- Horas caras
+
+### 🔔 Alertas inteligentes
+Desarrollar un sistema de notificaciones push que avise automáticamente durante las horas de menor coste energético (“Hora Oro”).
+
+### 📈 Viabilidad de negocio
+Analizar el mercado potencial mediante métricas TAM-SAM para evaluar la viabilidad comercial del proyecto en hogares españoles con tarifa regulada.
+
+---
+
+# 🚀 VISIÓN DEL PROYECTO
+
+SmartWatt no busca únicamente mostrar datos energéticos: busca convertirse en un asistente inteligente capaz de aprender, predecir y ayudar al usuario a tomar mejores decisiones de consumo de forma automática, sencilla y eficiente.
